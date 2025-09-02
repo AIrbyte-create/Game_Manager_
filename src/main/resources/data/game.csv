@@ -1,0 +1,3 @@
+//Gametype;Title;Description;IsSoldOut;PlayerCount;ExemplaresSold;playersCurrentlyOnline;isPopular
+Multiplayer;GTAV;Play as a not very legal Person;false;10000;34494999;69;true
+Singleplayer;Cyberpunk;Play as a cyber Person;false;12000;788765;0;true
